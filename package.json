@@ -1,0 +1,24 @@
+{
+  "name": "hw--ajs",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Ki5syN/HW--ajs#readme",
+  "bugs": {
+    "url": "https://github.com/Ki5syN/HW--ajs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ki5syN/HW--ajs.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@ki5syn/ajs": "^1.1.0"
+  }
+}
